@@ -1,0 +1,240 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap");
+* {
+  padding: 0;
+  margin: 0;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  background-color: #F6F7FE;
+}
+
+.wrapper {
+  padding-left: 10px;
+  padding-right: 10px;
+}
+.wrapper .heder {
+  max-width: 1150px;
+  width: 100%;
+  margin: 0 auto;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  padding-top: 24px;
+}
+.wrapper .heder button {
+  padding-left: 32px;
+  padding-top: 14px;
+  padding-right: 31px;
+  padding-bottom: 14px;
+  border-radius: 28px;
+  border: 0;
+  color: #FFFFFF;
+  background-color: #13183F;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 28px;
+  letter-spacing: 0px;
+}
+.wrapper .section {
+  margin: 0 auto;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  max-width: 1150px;
+  width: 100%;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  margin-top: 10px;
+}
+.wrapper .section .chesk h1 {
+  max-width: 457px;
+  width: 100%;
+  font-weight: 800;
+  font-size: 56px;
+  line-height: 100%;
+  letter-spacing: 0px;
+  color: #13183F;
+}
+.wrapper .section .chesk p {
+  max-width: 440px;
+  width: 100%;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 28px;
+  letter-spacing: 0px;
+  color: #83869A;
+  margin-top: 29px;
+}
+.wrapper .section .chesk .get {
+  padding-left: 32px;
+  padding-top: 19px;
+  padding-right: 31px;
+  padding-bottom: 16px;
+  background: -webkit-gradient(linear, left top, left bottom, from(#FF6F48), to(#F02AA6));
+  background: linear-gradient(180deg, #FF6F48 0%, #F02AA6 100%);
+  color: #FFFFFF;
+  cursor: pointer;
+  border: 0;
+  border-radius: 32px;
+  margin-top: 40px;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 28px;
+  letter-spacing: 0px;
+}
+.wrapper .cards {
+  margin: 0 auto;
+  max-width: 1150px;
+  width: 100%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+  padding-left: 10px;
+  padding-right: 10px;
+  gap: 30px;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  margin-top: 46px;
+  margin-bottom: 50px;
+}
+.wrapper .cards .carde {
+  max-width: 350px;
+  width: 100%;
+  height: 322px;
+  opacity: 1;
+  border-radius: 15px;
+  background: -webkit-gradient(linear, left top, left bottom, from(#FF6F48), to(#F02AA6));
+  background: linear-gradient(180deg, #FF6F48 0%, #F02AA6 100%);
+}
+.wrapper .cards .carde h3 {
+  font-weight: 800;
+  font-size: 32px;
+  line-height: 40px;
+  letter-spacing: 0px;
+  color: #FFFFFF;
+  width: 286px;
+  padding-left: 20px;
+  padding-top: 64px;
+}
+.wrapper .cards div {
+  width: 350px;
+  height: 322px;
+  opacity: 1;
+  border-radius: 15px;
+  background-color: #FFFFFF;
+  padding: 32px;
+}
+.wrapper .cards div h4 {
+  font-weight: 800;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0px;
+  color: #13183F;
+  padding-top: 20px;
+}
+.wrapper .cards div p {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 28px;
+  letter-spacing: 0px;
+  color: #83869A;
+  padding-top: 24px;
+}
+.wrapper .cards div h5 {
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 28px;
+  letter-spacing: 0px;
+  color: #F74780;
+  padding-top: 10px;
+}
+.wrapper .foter {
+  padding-left: 10px;
+  padding-right: 10px;
+  max-width: 1150px;
+  height: 120px;
+  background-color: #13183F;
+  margin: 0 auto;
+  margin-top: 140px;
+  margin-bottom: 50px;
+}
+.wrapper .foter .text {
+  margin: 0 auto;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  padding-top: 32px;
+  max-width: 1000px;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+}
+.wrapper .foter .text h3 {
+  font-weight: 800;
+  font-size: 36px;
+  line-height: 100%;
+  letter-spacing: 0px;
+  color: #FFFFFF;
+}
+.wrapper .foter .text .btn {
+  padding-left: 32px;
+  padding-top: 14px;
+  padding-right: 31px;
+  padding-bottom: 14px;
+  border-radius: 32px;
+  background: -webkit-gradient(linear, left top, left bottom, color-stop(-54.32%, #4851FF), to(#F02AA6));
+  background: linear-gradient(180deg, #4851FF -54.32%, #F02AA6 100%);
+  border: 0;
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 28px;
+  letter-spacing: 0px;
+}
+
+@media only screen and (max-width: 1133px) {
+  .section {
+    -ms-flex-wrap: wrap;
+        flex-wrap: wrap;
+  }
+  .section .chesk {
+    margin: 0 auto;
+    margin-top: 100px;
+  }
+}
+@media only screen and (max-width: 729px) {
+  .section .chesk {
+    margin: 0 auto;
+    margin-top: 100px;
+  }
+  .section .bg_img img {
+    margin: 0 auto;
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    width: 350px;
+  }
+}
